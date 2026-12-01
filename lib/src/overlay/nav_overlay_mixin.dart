@@ -53,8 +53,10 @@ mixin OverlayMixin {
     if (mounted) {
       _inited = true;
       _controller?.dispose();
-      _controller =
-          AnimationController(vsync: overlayState, duration: duration);
+      _controller = AnimationController(
+        vsync: overlayState,
+        duration: duration,
+      );
       controller.addStatusListener(listenStatus);
       onCreateOverlayEntry();
     }

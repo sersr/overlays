@@ -115,7 +115,7 @@ class OverlayPanelBuilder
     required WidgetGestureBuilder<OverlayPanelBuilder> builder,
     this.stay,
     this.showKey,
-  })   {
+  }) {
     addEntry(
       OverlayDisposeEntry(
         overlayMixin: this,

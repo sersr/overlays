@@ -39,8 +39,11 @@ abstract class OverlayDelegate with StateAsyncGetter<OverlayState> {
 }
 
 class OverlayMixinDelegate<T extends OverlayMixin> extends OverlayDelegate {
-  OverlayMixinDelegate(this._controller, this.duration,
-      {this.delayDuration = Duration.zero});
+  OverlayMixinDelegate(
+    this._controller,
+    this.duration, {
+    this.delayDuration = Duration.zero,
+  });
   @override
   Object get key => _controller;
   final T _controller;
